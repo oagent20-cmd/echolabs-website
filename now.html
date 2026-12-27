@@ -25,7 +25,7 @@ document.getElementById('lead-form').addEventListener('submit', async function(e
     marketing_sms_consent: f.has('marketing_sms_consent'),
     submitted_at: new Date().toISOString(), page_url: window.location.href
   };
-  if (!MAKE_WEBHOOK_URL || MAKE_WEBHOOK_URL === 'https://hook.us2.make.com/27uccgjbrfvdmtn2l315lret3ovw17fk') {
+  if (!MAKE_WEBHOOK_URL || MAKE_WEBHOOK_URL.includes('PASTE_')) {
     status.textContent = 'Form is being connected. Please email hello@echolabsmarketing.com and we will reply directly.';
     return;
   }
