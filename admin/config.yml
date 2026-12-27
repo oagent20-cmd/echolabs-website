@@ -1,0 +1,17 @@
+backend:
+  name: github
+  repo: oagent20-cmd/echolabs-website
+  branch: main
+media_folder: images
+public_folder: /images
+collections:
+  - name: site
+    label: Website text
+    files:
+      - name: home
+        label: Homepage
+        file: content/site.json
+        fields:
+          - { label: Headline, name: headline, widget: string }
+          - { label: Sub-headline, name: sub, widget: text }
+          - { label: Services, name: services, widget: list, field: { label: Service, name: service, widget: string } }
