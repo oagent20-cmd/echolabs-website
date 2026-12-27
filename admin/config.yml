@@ -2,6 +2,7 @@ backend:
   name: github
   repo: oagent20-cmd/echolabs-website
   branch: main
+  base_url: https://sveltia-cms-auth.echolabsmarketing1.workers.dev
 media_folder: images
 public_folder: /images
 collections:
